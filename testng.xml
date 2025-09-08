@@ -1,0 +1,9 @@
+<suite name="OrangeHRM_BDD_Suite" verbose="1" parallel="false">
+
+    <test name="Final_project">
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
